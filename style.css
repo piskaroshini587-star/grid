@@ -1,0 +1,35 @@
+*{
+
+}
+.container{
+    height:500px;
+    display:grid;
+    grid-template-columns: 80px 1fr;
+    grid-template-rows: 60px 1fr 120px 60px;
+    /*border:2px solid red;*/
+    gap:10px;
+    margin:150px;
+}
+.header{
+  grid-column: 1/3;
+  background-color: rgb(38, 252, 10);
+}
+.nav{
+    grid-column:1/2;
+    grid-row: 2/4;
+    background-color: rgb(38, 252, 10);
+}
+.Article{
+   grid-column: 2/3;
+   grid-row: 2/3;
+    background-color: rgb(38, 252, 10);
+}
+.Ads{
+   grid-column: 2/3;
+   grid-row: 3/4;  
+    background-color: rgb(38, 252, 10);
+}
+.Footer{
+    grid-column: 1/3;
+ background-color: rgb(38, 252, 10);
+}
